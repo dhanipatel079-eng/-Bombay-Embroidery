@@ -1,0 +1,84 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --color-obsidian: #070605;
+  --color-obsidian-card: #120f0c;
+  --color-obsidian-elevated: #19140f;
+  --color-gold: #d4af37;
+  --color-gold-light: #f0d788;
+  --color-gold-deep: #9f7922;
+  --color-ivory: #f5efe2;
+  --color-sand: #b4a996;
+}
+
+@layer base {
+  html {
+    background-color: #070605;
+    color: #f5efe2;
+    font-family: var(--font-sans);
+  }
+
+  body {
+    background-color: #070605;
+    color: #f5efe2;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+@keyframes gold-shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+@keyframes float-slow {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+@keyframes metro-hero-bounce {
+  0%, 100% {
+    transform: translateY(0);
+    opacity: 0.6;
+  }
+  50% {
+    transform: translateY(5px);
+    opacity: 1;
+  }
+}
+
+.gold-shimmer-text {
+  background: linear-gradient(
+    110deg,
+    #b88e2e 15%,
+    #f6e3a1 38%,
+    #d4af37 52%,
+    #f6e3a1 68%,
+    #b88e2e 88%
+  );
+  background-size: 220% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: gold-shimmer 7s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .gold-shimmer-text {
+    animation: none;
+    background-position: 50% 0;
+  }
+}

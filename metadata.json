@@ -1,0 +1,6 @@
+{
+  "name": "Mumbai Embroidery Stores",
+  "description": "Luxury black-and-gold storefront for Mumbai Embroidery Stores in Dharavi, Mumbai — zari threads, zardozi laces, pearls, beads, and handcrafted motifs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
